@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - NOAH Cafe</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white bg-opacity-95 backdrop-blur border-b border-gray-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="font-display text-2xl font-bold text-primary hover:text-terracotta transition-colors">
+                    ☕ NOAH
+                </a>
+                
+                <nav class="hidden md:flex gap-8 items-center">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="menu.html" class="nav-link">Menu</a>
+                    <a href="contact.html" class="btn btn-primary text-sm">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="h-80 bg-cover bg-center flex items-center justify-center relative" style="background-image: url('images/menu.jpg');">
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+        <div class="relative z-10 text-center text-white">
+            <h1 class="font-display text-5xl md:text-6xl font-bold mb-4">Our Menu</h1>
+            <p class="text-xl text-gray-100">Carefully crafted beverages for every coffee lover</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="py-20 px-4 bg-cream">
+        <div class="max-w-6xl mx-auto">
+            <!-- Espresso Drinks -->
+            <div class="mb-16">
+                <h2 class="font-display text-3xl font-bold text-primary pb-4 border-b-2 border-primary border-opacity-30 mb-8">Espresso Drinks</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="menu-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-display text-xl text-charcoal">Espresso</h3>
+                            <span class="text-primary font-bold">$2.50 / $3.50</span>
+                        </div>
+                        <p class="text-gray-600">Single or double shot of our signature espresso blend</p>
+                    </div>
+                    <div class="menu-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-display text-xl text-charcoal">Americano</h3>
+                            <span class="text-primary font-bold">$3.50</span>
+                        </div>
+                        <p class="text-gray-600">Espresso shots with hot water for a smooth, bold cup</p>
+                    </div>
+                    <div class="menu-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-display text-xl text-charcoal">Macchiato</h3>
+                            <span class="text-primary font-bold">$4.00</span>
+                        </div>
+                        <p class="text-gray-600">Espresso marked with a touch of steamed milk foam</p>
+                    </div>
+                    <div class="menu-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-display text-xl text-charcoal">Cortado</h3>
+                            <span class="text-primary font-bold">$4.00</span>
+                        </div>
+                        <p class="text-gray-600">Equal parts espresso and steamed milk—perfectly balanced</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Milk-Based Drinks -->
+            <div class="mb-16">
+                <h2 class="font-display text-3xl font-bold text-primary pb-4 border-b-2 border-primary border-opacity-30 mb-8">Milk-Based Drinks</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="menu-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-display text-xl text-charcoal">Artisan Latte</h3>
+                            <span class="text-primary font-bold">$5.00</span>
+                        </div>
+                        <p class="text-gray-600">Silky microfoam with our signature espresso and steamed milk</p>
+                    </div>
+                    <div class="menu-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-display text-xl text-charcoal">Cappuccino</h3>
+                            <span class="text-primary font-bold">$5.00</span>
+                        </div>
+                        <p class="text-gray-600">Rich espresso with velvety milk foam and a hint of cocoa</p>
+                    </div>
+                    <div class="menu-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-display text-xl text-charcoal">Flat White</h3>
+                            <span class="text-primary font-bold">$5.25</span>
+                        </div>
+                        <p class="text-gray-600">Smooth espresso with microfoam milk for a creamy texture</p>
+                    </div>
+                    <div class="menu-card">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-display text-xl text-charcoal">Mocha</h3>
+                            <span class="text-primary font-bold">$5.50</span>
+                        </div>
+                        <p class="text-gray-600">Espresso, steamed milk, and rich chocolate—a decadent treat</p>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12 px-4">
+        
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 NOAH Cafe. All rights reserved.</p>
+            </div>
+    </footer>
+</body>
+</html>

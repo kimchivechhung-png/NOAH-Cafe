@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOAH Cafe - Where Every Cup Tells a Story</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white bg-opacity-95 backdrop-blur border-b border-gray-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="font-display text-2xl font-bold text-primary hover:text-terracotta transition-colors">
+                    ☕ NOAH
+                </a>
+                
+                <nav class="hidden md:flex gap-8 items-center">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="menu.html" class="nav-link">Menu</a>
+                    <a href="contact.html" class="btn btn-primary text-sm">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="h-screen bg-cover bg-center flex items-center justify-center relative" style="background-image: url('images/hero.jpg');">
+        <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+        <div class="relative z-10 text-center text-white">
+            <h1 class="font-display text-6xl md:text-7xl font-bold mb-4">NOAH Cafe</h1>
+            <p class="text-xl md:text-2xl font-light mb-8">Where every cup tells a story</p>
+            <div class="flex gap-4 justify-center flex-wrap">
+                <a href="menu.html" class="btn btn-primary">Explore Our Menu</a>
+                <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="py-20 px-4 bg-cream">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="section-title">Crafted by Hand</h2>
+                    <p class="section-text">
+                        At NOAH Cafe, we believe that coffee is more than just a beverage—it's a moment of connection, a ritual of warmth, and a celebration of craft. Every cup is prepared with intention and care.
+                    </p>
+                    <p class="section-text">
+                        We source the finest beans from around the world and roast them in-house to bring out their unique character and flavor profile.
+                    </p>
+                    <a href="about.html" class="btn btn-primary inline-block">Learn Our Story</a>
+                </div>
+                <div class="rounded-lg overflow-hidden shadow-lg">
+                    <img src="images/about.jpg" alt="NOAH Cafe Interior" class="w-full h-96 object-cover hover:scale-105 transition-all duration-300">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="h-1 bg-gradient-to-r from-transparent via-primary to-transparent"></div>
+
+    <!-- Menu Preview Section -->
+    <section class="py-20 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Our Signature Drinks</h2>
+                <p class="text-lg text-gray-600">Discover our carefully curated selection of specialty beverages</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div class="menu-card">
+                    <h3 class="font-display text-2xl mb-3 text-charcoal">Single Origin Pour</h3>
+                    <p class="text-gray-600 mb-4">Handcrafted pour-over highlighting the unique terroir of our featured origin</p>
+                    <p class="text-primary font-bold text-lg">$5.50</p>
+                </div>
+                <div class="menu-card">
+                    <h3 class="font-display text-2xl mb-3 text-charcoal">Signature Espresso</h3>
+                    <p class="text-gray-600 mb-4">Our house blend espresso—bold, balanced, and perfectly extracted</p>
+                    <p class="text-primary font-bold text-lg">$3.50</p>
+                </div>
+                <div class="menu-card">
+                    <h3 class="font-display text-2xl mb-3 text-charcoal">Artisan Latte</h3>
+                    <p class="text-gray-600 mb-4">Silky microfoam paired with our signature espresso and steamed milk</p>
+                    <p class="text-primary font-bold text-lg">$5.00</p>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="menu.html" class="btn btn-primary">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="font-display text-xl font-bold mb-4 text-primary">☕ NOAH</h3>
+                    <p class="text-gray-300">Where every cup tells a story. Crafted by hand, enjoyed together.</p>
+                </div>
+        
+                <div>
+                    <h3 class="font-display text-xl font-bold mb-4 text-primary">Get in Touch</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>📍 168 Coffee Street, Phnom Penh City</li>
+                        <li>📞 (885) 123-4567</li>
+                        <li>✉️ kimchivechhun@gmail.com</li>
+                        <li>🕐 Mon-Fri 7am-7pm, Sat-Sun 8am-6pm</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 NOAH Cafe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

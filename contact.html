@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - NOAH Cafe</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white bg-opacity-95 backdrop-blur border-b border-gray-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="font-display text-2xl font-bold text-primary hover:text-terracotta transition-colors">
+                    ☕ NOAH
+                </a>
+                
+                <nav class="hidden md:flex gap-8 items-center">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="menu.html" class="nav-link">Menu</a>
+                    <a href="contact.html" class="btn btn-primary text-sm">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="h-80 bg-cover bg-center flex items-center justify-center relative" style="background-image: url('images/contact.jpg');">
+        <div class="relative z-10 text-center text-white">
+            <h1 class="font-display text-5xl md:text-6xl font-bold mb-4">Get in Touch</h1>
+            <p class="text-xl text-gray-100">We'd love to hear from you. Reach out anytime!</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20 px-4 bg-cream">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div>
+                    <h2 class="section-title">Send us a Message</h2>
+                    <form action="https://formspree.io/f/xyzabc123" method="POST" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-charcoal mb-2">Name</label>
+                            <input type="text" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-charcoal mb-2">Email</label>
+                            <input type="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-charcoal mb-2">Message</label>
+                            <textarea name="message" rows="5" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h2 class="section-title">Visit Us</h2>
+
+                    <div class="contact-card">
+                        <h3 class="font-display text-xl mb-3 text-primary">📍 Location</h3>
+                        <p class="text-gray-600">168 Coffee Street<br>Phnom Penh City<br>Cambodia</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3 class="font-display text-xl mb-3 text-primary">📞 Phone</h3>
+                        <p class="text-gray-600"><a href="tel:+18851234567" class="text-primary hover:text-primary-dark transition-colors">(885) 123-4567</a></p>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3 class="font-display text-xl mb-3 text-primary">✉️ Email</h3>
+                        <p class="text-gray-600"><a href="mailto:kimchivechhun@gmail.com" class="text-primary hover:text-primary-dark transition-colors">kimchivechhun@gmail.com</a></p>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3 class="font-display text-xl mb-3 text-primary">🕐 Hours</h3>
+                        <p class="text-gray-600">
+                            <strong>Monday - Friday:</strong> 7:00 AM - 7:00 PM<br>
+                            <strong>Saturday:</strong> 8:00 AM - 6:00 PM<br>
+                            <strong>Sunday:</strong> 8:00 AM - 5:00 PM
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
